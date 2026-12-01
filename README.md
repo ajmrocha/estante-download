@@ -26,6 +26,7 @@ Como instalar: veja [Instalar](#instalar) e [Versão portátil](#versão-portát
 - [Estante](#estante)
 - [Página do item](#página-do-item)
 - [Diário](#diário)
+- [Cópia de segurança](#cópia-de-segurança)
 - [A janela](#a-janela)
 
 ### Hoje: marcar o dia
@@ -98,6 +99,15 @@ O Diário mostra o que você leu e assistiu ao longo do tempo. O filtro **Mostra
 ![Diário: semana na horizontal, uma linha por dia](docs/imagens/diario-semana-horizontal.png)
 
 ![Diário: linha do tempo por mês](docs/imagens/diario-linha-mes.png)
+
+### Cópia de segurança
+
+Para não perder nada ao formatar o computador ou trocar de PC: **Cópia de segurança**, no menu da esquerda.
+
+- **Salvar cópia…:** grava num arquivo `.zip` os itens, os dias marcados e as capas. Guarde num pendrive ou na nuvem (OneDrive, Google Drive).
+- **Restaurar de uma cópia…:** escolha o arquivo; o app mostra o que tem nele e pede confirmação antes de trocar a estante. A estante que estava antes fica guardada na pasta `backup`.
+
+![Cópia de segurança: salvar e restaurar](docs/imagens/copia.png)
 
 ### A janela
 

@@ -26,6 +26,7 @@ Como instalar: veja [Instalar](#instalar) e [Versão portátil](#versão-portát
 - [Estante](#estante)
 - [Página do item](#página-do-item)
 - [Diário](#diário)
+- [Card para compartilhar](#card-para-compartilhar)
 - [Cópia de segurança](#cópia-de-segurança)
 - [A janela](#a-janela)
 
@@ -99,6 +100,20 @@ O Diário mostra o que você leu e assistiu ao longo do tempo. O filtro **Mostra
 ![Diário: semana na horizontal, uma linha por dia](docs/imagens/diario-semana-horizontal.png)
 
 ![Diário: linha do tempo por mês](docs/imagens/diario-linha-mes.png)
+
+### Card para compartilhar
+
+Uma imagem com as capas do que você leu e assistiu, para postar no status do WhatsApp, nos stories ou no feed do Instagram. Botão **Criar card** na tela Hoje e no Diário.
+
+- **Período:** Dia, Semana, Mês ou Ano, com as setas para escolher qual (este mês, o mês passado…).
+- **Formato:** Story 9:16 (a tela do celular: status do WhatsApp e stories do Instagram) ou Feed 4:5 (post do Instagram).
+- **Mostrar:** tudo ou só algumas categorias.
+- **O card:** as capas com o nome embaixo, o selo da temporada e ✓ no que você finalizou no período, com a primeira capa desfocada no fundo.
+- **Salvar imagem…** grava um PNG; **Copiar imagem** deixa colar direto no WhatsApp Web ou Desktop com **Ctrl+V**.
+
+![Card para compartilhar: período, formato e prévia](docs/imagens/card.png)
+
+![Exemplo de card do mês, no formato Story](docs/imagens/card-exemplo.png)
 
 ### Cópia de segurança
 
